@@ -9,7 +9,7 @@
 
     ```
     Restart hdfs5-JOURNALNODE-fceba40817615a3b222445926e14980d
-      STARTED |
+    Started
     ```
 
 3. Roll the edits of an HDFS Nameservice.
@@ -22,6 +22,6 @@
 4. Exit maintenance mode.
 
     ```
-    Exit Maintenance Mode
-     └── Explicit maintenance mode []
+    Exit maintenance mode
+     └── Maintenance owners: []
     ```
