@@ -141,7 +141,7 @@
   
     ```
     Enter Maintenance Mode
-     └── Maintenance owners: ["ROLE"]
+    └── Maintenance owners: ["ROLE"]
     ```
   
     (2) Restart role.
@@ -155,7 +155,7 @@
   
     ```
     Exit Maintenance Mode
-     └── Maintenance owners: []
+    └── Maintenance owners: []
     ```
   
 11. Repeat these step if remained next batch.
@@ -167,7 +167,7 @@
     ```
     Do you want to turn on auto balancer (y|n)?  y
     Enable auto Balancer
-     └── java -jar .../hbase-manager-1.2-1.4.1.jar assign zk001 balancer on  | tail -1
-     └── Automatic balancer is turned on
+    └── java -jar .../hbase-manager-1.2-1.4.1.jar assign zk001 balancer on  | tail -1
+    Automatic balancer is turned on
     Finish
     ```
