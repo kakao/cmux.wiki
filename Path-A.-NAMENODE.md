@@ -21,7 +21,7 @@
 
     ```
     Restart hdfs-NAMENODE-24d77351c2c1b2bf1c7434ba9c21219f
-     STARTED |
+    Started
     ```
 
 4. Wait for HA status to become ACTIVE.
@@ -35,5 +35,5 @@
 
     ```
     Exit Maintenance Mode
-     └── Explicit maintenance mode []
+     └── Maintenance owners: []
     ```
