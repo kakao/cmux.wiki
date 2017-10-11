@@ -148,14 +148,14 @@
   
     ```
     Restart hbase1-REGIONSERVER-d334e1072927bbc0d358f23f1709fec5
-     STARTED |
+    Started
     ```
   
     (3) Exit maintenance mode.
   
     ```
     Exit Maintenance Mode
-     └── Explicit maintenance mode []
+     └── Maintenance owners: []
     ```
   
 11. Repeat these step if remained next batch.
