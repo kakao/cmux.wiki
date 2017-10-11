@@ -112,10 +112,11 @@
   
     ```
     Disableig auto balancer
-      └── java -jar .../hbase-manager-1.2-1.4.1.jar assign zk1.kakao.cmux balancer off  | tail -1
-      └── Automatic balancer is turned off.
+    └── java -jar .../hbase-manager-1.2-1.4.1.jar assign zk1.kakao.cmux balancer off  | tail -1
+    Automatic balancer is turned off.
     Export assignment of all Regions to /tmp/cm1_cluster3_20170222_130129.exp
-      └── java -jar .../hbase-manager-1.2-1.4.1.jar assign zk1.kakao.cmux export /tmp/cm1_cluster3_20170222_130129.exp
+    └── java -jar .../hbase-manager-1.2-1.4.1.jar assign zk1.kakao.cmux export /tmp/cm1_cluster3_20170222_130129.exp
+    Exported
     ```
   
 10. Perform rolling restart roles for selected hosts.
@@ -131,15 +132,15 @@
       ```
       Stop [host005.kakao.cmux] yarn3-NODEMANAGER-9fbfadaba0a58469c2f1691d312d3d60
       Enter maintenance mode
-        └── Maintenance owners: ["ROLE"]
+      └── Maintenance owners: ["ROLE"]
       Stop yarn3-NODEMANAGER-9fbfadaba0a58469c2f1691d312d3d60
-        └── STOPPED  |
+      Stopped
       ...
       Stop [host005.kakao.cmux] hdfs3-DATANODE-9fbfadaba0a58469c2f1691d312d3d60
       Enter maintenance mode
-        └── Maintenance owners: ["ROLE"]
+      └── Maintenance owners: ["ROLE"]
       Stop hdfs3-DATANODE-9fbfadaba0a58469c2f1691d312d3d60
-        └── STOPPED  |
+      Stopped
       ```
     
       **If REGIONSERVERs are running on these hosts:**
@@ -159,15 +160,15 @@
       ```
       Start [host005.kakao.cmux] hdfs3-DATANODE-9fbfadaba0a58469c2f1691d312d3d60
       Start hdfs3-DATANODE-9fbfadaba0a58469c2f1691d312d3d60
-        └── STARTED  |
+      Started
       Exit maintenance mode
-        └── Maintenance owners: []
+      └── Maintenance owners: []
       ...
       Start [host005.kakao.cmux] yarn3-NODEMANAGER-9fbfadaba0a58469c2f1691d312d3d60
       Start yarn3-NODEMANAGER-9fbfadaba0a58469c2f1691d312d3d60
-        └── STARTED  |
+      Started
       Exit maintenance mode
-        └── Maintenance owners: []
+      └── Maintenance owners: []
       ```
     
       **If REGIONSERVERs are running on these hosts:**
@@ -185,7 +186,7 @@
     ```
     Do you want to turn on auto balancer (y|n)?  y
     Enabling auto Balancer
-     └── java -jar .../hbase-manager-1.2-1.4.1.jar assign zk1.kakao.cmux balancer on | tail -1
-     └── Automatic balancer is turned on.
+    └── java -jar .../hbase-manager-1.2-1.4.1.jar assign zk1.kakao.cmux balancer on | tail -1
+    Automatic balancer is turned on
     Finish
     ```
