@@ -2,7 +2,7 @@
 
     ```
     Enter Maintenance Mode
-     └── Maintenance owners: ["ROLE"]
+    └── Maintenance owners: ["ROLE"]
     ```
 
 2. Failover NameNode.
@@ -12,7 +12,7 @@
     [namenode1] hdfs-NAMENODE-24d77351c2c1b2bf1c7434ba9c21219f (ACTIVE)
       => [namenode2] hdfs-NAMENODE-f777fe3da2dfe84c5bbc41c319741aff (STANDBY)
     Wait to complete [OK]
-      └── namenode1 is now a STANDBY NameNode
+    └── namenode1 is now a STANDBY NameNode
     ```
 
     > If this NameNode is a STANDBY, skip this step.
@@ -28,12 +28,12 @@
 
     ```
     Wait for HA status to become active
-      └── OK STANDBY
+    └── OK STANDBY
     ```
 
 5. Exit maintenance mode.
 
     ```
     Exit Maintenance Mode
-     └── Maintenance owners: []
+    └── Maintenance owners: []
     ```
