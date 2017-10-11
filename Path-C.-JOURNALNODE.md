@@ -2,7 +2,7 @@
 
     ```
     Enter Maintenance Mode
-     └── Maintenance owners: ["ROLE"]
+    └── Maintenance owners: ["ROLE"]
     ```
 
 2. Restart this role.
@@ -16,12 +16,12 @@
 
     ```
     Roll the edits of an HDFS Nameservice
-      Wait to complete [OK]
+    Wait to complete [OK]
     ```
 
 4. Exit maintenance mode.
 
     ```
     Exit maintenance mode
-     └── Maintenance owners: []
+    └── Maintenance owners: []
     ```
