@@ -9,10 +9,10 @@
 
     ```
     Failing over NameNode
-      [namenode1] hdfs-NAMENODE-24d77351c2c1b2bf1c7434ba9c21219f (ACTIVE)
-        => [namenode2] hdfs-NAMENODE-f777fe3da2dfe84c5bbc41c319741aff (STANDBY)
-       Wait for failover \
-       namenode1 is now a STANDBY NameNode
+    [namenode1] hdfs-NAMENODE-24d77351c2c1b2bf1c7434ba9c21219f (ACTIVE)
+      => [namenode2] hdfs-NAMENODE-f777fe3da2dfe84c5bbc41c319741aff (STANDBY)
+    Wait to complete [OK]
+      └── namenode1 is now a STANDBY NameNode
     ```
 
     > If this NameNode is a STANDBY, skip this step.
@@ -27,7 +27,7 @@
 4. Wait for HA status to become ACTIVE.
 
     ```
-    Wait for HA status to become active \
+    Wait for HA status to become active
       └── OK STANDBY
     ```
 
