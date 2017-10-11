@@ -166,8 +166,8 @@
   
     ```
     Do you want to turn on auto balancer (y|n)?  y
-    Enabling auto Balancer
+    Enable auto Balancer
      └── java -jar .../hbase-manager-1.2-1.4.1.jar assign zk001 balancer on  | tail -1
-     └── Automatic balancer is turned on.
+     └── Automatic balancer is turned on
     Finish
     ```
